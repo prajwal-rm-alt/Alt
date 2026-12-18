@@ -74,14 +74,6 @@ export interface PointerState {
   y: number;
 }
 
-export interface SampleArtwork {
-  id: string;
-  title: string;
-  subtitle: string;
-  src: string;
-  defaults?: Partial<AsciiConfig>;
-}
-
 export interface ColorPreset {
   id: string;
   label: string;
