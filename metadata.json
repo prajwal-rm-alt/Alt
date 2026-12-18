@@ -1,0 +1,6 @@
+{
+  "name": "GlyphCraft",
+  "description": "Transform images into customizable animated ASCII art with live font sizing, color palettes, motion effects, and video or HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
